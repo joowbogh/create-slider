@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slider</title>
+  <!-- style -->
+  <link rel="stylesheet" href="style.css">
+  <!-- fontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <main id="main">
+    <div class="slider">
+      <div class="slides">
+        <!-- slide 1 -->
+        <div class="slide active">
+          <img src="./img/photo-1.avif" alt="mane1">
+          <div class="content">
+            <p>"Fantastic platform! The courses are well-structured, and I learned a lot in a short time. Highly recommended for anyone looking to improve their skills!"</p>
+            <div class="qoute">
+              <i class="fa-solid fa-quote-left"></i>
+            </div>
+            <h3 class="name">Ahmad Ali</h3>
+            <span class="job">Frontend Developer</span>
+          </div>
+        </div>
+        <!-- slide 2 -->
+        <div class="slide">
+          <img src="./img/photo-2.avif" alt="mane2">
+          <div class="content">
+            <p>"This platform has changed the way I approach learning. The material is comprehensive, and the support team is very responsive."</p>
+            <div class="qoute">
+              <i class="fa-solid fa-quote-left"></i>
+            </div>
+            <h3 class="name">Omar Farooq</h3>
+            <span class="job">Backend Developer</span>
+          </div>
+        </div>
+        <!-- slide 3 -->
+        <div class="slide">
+          <img src="./img/photo-3.avif" alt="mane3">
+          <div class="content">
+            <p>"I've tried many online learning sites, but this one stands out. The interface is user-friendly, and the content quality is excellent."</p>
+            <div class="qoute">
+              <i class="fa-solid fa-quote-left"></i>
+            </div>
+            <h3 class="name">Youssef khan</h3>
+            <span class="job">Full Stack Developer</span>
+          </div>
+        </div>
+        <!-- slide 4 -->
+        <div class="slide">
+          <img src="./img/photo-4.avif" alt="mane4">
+          <div class="content">
+            <p>"An amazing experience from start to finish. The lessons are easy to follow, and the instructors are incredibly knowledgeable."</p>
+            <div class="qoute">
+              <i class="fa-solid fa-quote-left"></i>
+            </div>
+            <h3 class="name">Hassan Jmail</h3>
+            <span class="job">Software Architect</span>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="prev"><i class="fa-solid fa-chevron-left"></i></button>
+      <button type="button" class="next"><i class="fa-solid fa-chevron-right"></i></button>
+      <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </main>
+
+  <!-- script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
